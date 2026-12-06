@@ -93,6 +93,9 @@ Text Domain: alex-karner
 .ak-site .ak-now-date span { display:block; text-transform:uppercase; font-size:10px; letter-spacing:.13em; margin-bottom:4px; }
 .ak-site .ak-now h2 { font:500 18px/1.3 'DM Sans',Arial,sans-serif; letter-spacing:-.02em; }
 .ak-site .ak-now p { margin-top:6px; font-size:14px; color:var(--ak-muted); }
+.ak-site .ak-news h3 { font:500 15px/1.5 'DM Sans',Arial,sans-serif; letter-spacing:normal; }
+.ak-site .ak-news article + article { margin-top:16px; padding-top:16px; border-top:1px solid var(--ak-line); }
+.ak-site .ak-news a { color:var(--ak-green); text-decoration-color:currentColor; }
 .ak-site details { margin-top:12px; }
 .ak-site summary { width:fit-content; font-size:13px; font-weight:500; color:var(--ak-green); text-decoration:underline; text-underline-offset:4px; }
 .ak-site summary:hover { text-decoration-thickness:2px; }
