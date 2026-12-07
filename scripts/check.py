@@ -47,7 +47,12 @@ home = (ROOT/'index.html').read_text()
 cv = (ROOT/'publications/index.html').read_text()
 assert 'At ACSP with our students' not in home
 assert 'Upcoming: ACSP' not in cv
-assert '<h3>ACSP, October 2026</h3>' in cv
+conferences = cv.split('id="conference-presentations"', 1)[1].split('</details>', 1)[0]
+papers_2026 = conferences.split('<h4>2026</h4>', 1)[1].split('</section>', 1)[0]
+for title in ('From Observation to Intervention', 'Beyond Compliance: Reimagining',
+              'Who Does the Transportation Insecurity Index Miss?'):
+    assert papers_2026.count(title) == 1, title
+assert 'Tackling Power and Politics in Transportation' not in conferences
 assert cv.count('class="ak-cv-section"') == 12
 assert cv.count('<table>') == 4
 assert 'UT Account' not in cv
